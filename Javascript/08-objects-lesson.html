@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const employee = {
+            name: 'Rohit',
+            age: 28,
+            'employee-passion': 'developer'
+        }
+
+        console.log(employee.name);
+        console.log(employee.age);
+        /*
+         console.log(employee.employee-passion);
+         this is not allowed as the key name has an hiphen and dot operator will misunderstand this to a arithmetic computation. Hence we use square brackets to access such values
+        */
+        console.log(employee['employee-passion']);
+
+        //nested objects
+
+        const product = {
+            name: 'shirt',
+            rating: {
+                start: 4.5,
+                count: 80
+            }
+        }
+
+        console.log(typeof product);
+
+        console.log(product);
+        console.log(product.rating.count);
+
+
+        // fucntion inside the object
+        const demo = {
+            name: 'demo',
+            fun: function add(a, b) {
+                console.log(a + b);
+            }
+        }
+
+        // calling fucntion present inside the object
+        demo.fun(10, 20);
+
+
+        // converting Javascript Objet to JSON using Built-In Object Methods
+        // JSON stores everything in key-value pair and JSON data is stored in double quotes and it does not allow fucntions, hence if we try to convert a javascript object to json object it will ignore function if any present
+
+        const result = JSON.stringify(demo);
+        console.log(result);
+
+        const test = JSON.stringify(product);
+        console.log(test)
+
+        // converting JSON object back to Javascript object
+        const jsonObject = JSON.stringify(product);
+        const javaScriptObject = JSON.parse(jsonObject);
+        console.log(javaScriptObject);
+
+
+        // objects and their shorthand
+
+        const object1 = {
+            'message': 'Good job'
+        }
+
+        const object2 = object1;
+        console.log(object1 === object2);
+
+        const object3 = {
+            message: 'Good job'
+        }
+        console.log(object1 === object3);
+
+
+        const object4 = {
+            message: 'Good job',
+            price: 25
+        }
+
+        // to access the property using normal way
+        // const message = object4.message;
+
+        // to access the property of object using shorthand
+        // we can access multiple values like this using shorthand, the variables must match orelse it will return a default value as undefined
+        const { message, price } = object4;
+        console.log(message);
+        console.log(price);
+
+        //trying to store a property where key name and value variable name are same
+        const object5 = {
+            message: message // key name and value variable name from object4 are same
+        }
+        console.log(object5);
+
+        // the above can be done using a shorthand too
+        const object6 = {
+            message,
+            price: 40
+        }
+        console.log(object6);
+
+
+        // lets see how to shorthand a fucntion inside the object
+
+        // traditional way:
+        const object7 = {
+            method: function function1() {
+                console.log("This is a method");
+            }
+        }
+        object7.method();
+
+        // using shorthand
+        const object8 = {
+            method() {
+                console.log("This is a method");
+            }
+        }
+        object8.method();
+    </script>
+</body>
+
+</html>

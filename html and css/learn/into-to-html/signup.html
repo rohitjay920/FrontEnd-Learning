@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+</head>
+
+<body>
+    <h1 style="text-align: center;"></h1>
+
+    <form action="/submit" method="get">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="username">
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="useremail">
+        <label for="password">Enter your password:</label>
+        <input type="password" id="password" name="password">
+
+
+        <h3>Select your hobbies:</h3>
+        <input type="checkbox" id="coding" name="hobby" value="Coding">
+        <label for="coding">Coding</label><br>
+
+        <input type="checkbox" id="reading" name="hobby" value="Reading">
+        <label for="reading">Reading</label><br>
+
+        <input type="checkbox" id="gaming" name="hobby" value="Gaming">
+        <label for="gaming">Gaming</label><br>
+
+
+        <h3>Select your gender:</h3>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label><br>
+
+
+        <label for="age">Enter your age:</label>
+        <input type="number" id="age" name="age" min="1" max="100" step="1"><br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <label for="appt">Choose a meeting time:</label>
+        <input type="time" id="appt" name="appt"><br><br>
+
+        <label for="fruits">Choose a fruit:</label>
+        <select id="fruits" name="fruits">
+            <option value="apple">Apple</option>
+            <option value="banana">Banana</option>
+            <option value="mango">Mango</option>
+            <option value="orange">Orange</option>
+        </select>
+
+        <br><br><br>
+
+        <label for="color">Select your favorite color:</label>
+        <select id="color" name="color">
+            <option value="" disabled selected>Select a color</option>
+            <option value="red">Red</option>
+            <option value="blue">Blue</option>
+            <option value="green">Green</option>
+            <option value="yellow">Yellow</option>
+        </select>
+
+
+
+
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+
+</html>

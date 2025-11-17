@@ -1,0 +1,225 @@
+nav {
+    height: 85px;
+  
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+
+    /* Glass effect */
+    background: rgba(255, 255, 255, 0.3);
+    /* translucent */
+    backdrop-filter: blur(10px);
+    /* applies blur behind it */
+    -webkit-backdrop-filter: blur(10px);
+    /* Safari support */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+   
+}
+
+.nav-left {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.nav-left p span {
+    font-size: 20px;
+    color: rgb(31, 111, 208);
+}
+
+.logo {
+    margin: 0;
+    color: rgb(31, 111, 208);
+}
+
+.tagline {
+    margin: 0;
+    font-size: 14px;
+    color: grey;
+}
+
+.nav-links {
+    display: flex;
+    gap: 50px;
+    max-width: 500px;
+
+}
+
+a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+
+}
+
+.request-demo-button {
+    background-color: white;
+    border: 1px solid rgb(31, 111, 208);
+    height: 36px;
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(31, 111, 208);
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 8px;
+
+}
+
+.get-started-button,
+.book-appointment-button {
+    background-color: rgb(31, 111, 208);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 0 2px black;
+}
+
+section {
+    margin-top: 85px;
+    padding: 40px 80px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.doctor-card {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    padding: 25px 20px;
+    border-radius: 5px;
+}
+
+.left-card {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+
+.doctor-avatar {
+    background-color: rgba(47, 13, 13, 0.5);
+    height: 60px;
+    width: 60px;
+    border-radius: 30px;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+
+}
+
+.doctor-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 3px;
+}
+
+.verified {
+    background-color: rgb(31, 111, 208);
+    height: 15px;
+    width: 15px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: white;
+
+}
+
+.doctor-info {
+    line-height: 1.6;
+}
+
+.doctor-info h3,
+p {
+    margin: 0;
+}
+
+.doctor-info p,
+.reviews p {
+    color: grey;
+    font-size: 14px;
+}
+
+.doctor-info .fee {
+    color: black;
+    font-weight: bold;
+}
+
+.right-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.reviews {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 10px;
+}
+
+.rating {
+    font-weight: bold;
+    height: 40px;
+    width: 40px;
+    color: black;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid rgb(31, 111, 208);
+    border-radius: 50%;
+    font-size: 14px;
+}
+
+.appointment-button {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 20px;
+}
+
+.view-profile {
+    color: rgb(31, 111, 208);
+    font-weight: bold;
+    font-size: 14px;
+    padding-right: 20px;
+}
+
+.book-appointment-button {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    height: 36px;
+}

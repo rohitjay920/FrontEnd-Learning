@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=x, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button class="hello-button">Hello</button>
+
+
+    <script>
+        // can alter the entire body of html
+        // document.body.innerHTML = "Hello World";
+        // document.body.innerHTML = "<button>This is a DOM lesson</button>"
+
+        // used to change the title of the document
+        // document.title = "DOM";
+
+        // logs the entire document body by converting the html into JS object
+        // console.log(document.body);
+
+
+        // to select and fetch a particular element by name/attribute we use the below object:
+        // console.log(document.querySelector('button')); // logs the entire element
+        // console.log(document.querySelector('button').innerHTML); // logs the text given to the element
+        // document.querySelector('button').innerHTML = 'changed';
+        // console.log(document.querySelector('button').innerHTML);
+
+        console.log(document.querySelector('.hello-button').innerHTML); 
+    </script>
+</body>
+
+</html>

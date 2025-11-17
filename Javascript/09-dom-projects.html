@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .js-subscribe-button {
+            border: none;
+            background-color: black;
+            padding: 10px 15px;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .is-subscribed {
+            color: black;
+            background-color: rgb(231, 223, 223);
+        }
+
+        .cost-input {
+            font-size: 15px;
+            padding: 10px;
+        }
+
+        .calculate-button {
+            background-color: green;
+            color: white;
+            font-size: 15px;
+            padding: 10px 20px;
+            cursor: pointer;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <button class="js-subscribe-button" onclick="
+            subscribe();
+        ">Subscribe</button>
+
+
+    <br>
+    <p>Amazon Shipping Calculator</p>
+
+    <p>Orders under $40=+$10 shipping.</p>
+
+    <p>Orders over $40 = FREE shipping.</p>
+
+    <input type="text" class="js-cost-input cost-input" placeholder="Cost of order" onkeydown="
+        console.log(event);
+        console.log(event.key);
+
+        handleCostKeydown(event);
+    ">
+
+    <button onclick="
+        calculateTotal();
+    " class="calculate-button">Calculate</button>
+
+    <p class="js-total-cost"></p>
+
+    <script>
+
+        // document object represents the webpage
+        // window object represents the browser, a webpage will be inside the browser.
+
+        // entering the key on keyboard is called event and the attributes which will listen to them are called even listeners. eg: for click event we have 'onClick' event listener. similarly for keyborad event, we have 'onkeydown' event listener. To acheive this we use Event object in JS. Inside Event object 'event.key' will tell us which key was pressed on keyboard.
+
+        function handleCostKeydown(event) {
+            // is user is pressing enter after entering the input then call the same function which the button element was calling
+            if (event.key === 'Enter') {
+                calculateTotal();
+            }
+        }
+
+        function subscribe() {
+            const buttonElement = document.querySelector('.js-subscribe-button');
+            //  using innerText instead innerHTML as innerHTML is strict, if there are any leading or training spaces added by mistake then if condition will never execute. Hence innerText is used where only text is taken. The leading/trailing spaces are not inside the quotes, its outside the quotes in the document.
+            if (buttonElement.innerText === 'Subscribe') {
+                buttonElement.innerHTML = 'Subscribed';
+
+                // after clicking i want to add a class to the button so that i can style it. to do that we use classList object.
+
+                buttonElement.classList.add('is-subscribed');
+            }
+            else {
+                buttonElement.innerHTML = 'Subscribe';
+                buttonElement.classList.remove('is-subscribed');
+            }
+        }
+
+
+        function calculateTotal() {
+            let inputElement = document.querySelector('.js-cost-input');
+
+            let cost = Number(inputElement.value); // converting string to number
+
+            if (cost < 40) {
+                cost = cost + 10;
+            }
+
+            document.querySelector('.js-total-cost').innerHTML = `$${cost}`;
+
+        }
+    </script>
+</body>
+
+</html>

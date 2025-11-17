@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock-paper-scissor</title>
+
+    <link rel="stylesheet" href="styles/10-rock-paper-scissors.css">
+</head>
+
+<body>
+    <h2>Rock Paper Scissor</h2>
+
+    <button onclick="
+    
+       playGame('rock');
+    " class="move-button">
+        <img class="move-icon" src="images/rock-emoji.png" alt="">
+    </button>
+
+    <button onclick="
+       playGame('paper');
+    " class="move-button">
+        <img class="move-icon" src="images/paper-emoji.png" alt="">
+    </button>
+
+    <button onclick="
+       playGame('scissors');
+    " class="move-button">
+        <img class="move-icon" src="images/scissors-emoji.png" alt="">
+    </button>
+
+    <p class="js-result result"></p>
+    <p class="js-moves">
+
+    </p>
+    <p class="js-score score"></p>
+
+
+    <button onclick="
+        score.wins = 0;
+        score.losses = 0;
+        score.tie = 0;
+
+        localStorage.removeItem('score'); // removes item from broswer local storage
+
+        updateScoreElement();
+
+        // basically i am hiding these two elements after resetting the score
+        document.querySelector('.js-result').style.display = 'none';
+
+        document.querySelector('.js-moves').style.display = 'none';
+
+    " class="reset-score-button">Reset Score</button>
+
+    <script src="scripts/10-rock-paper-scissors.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid{
+            display: grid;
+            grid-template-columns: 100px 100px 100px;
+            margin-bottom: 50px;
+        }
+        .grid-1{
+            display: grid;
+            grid-template-columns: 100px 100px 200px;
+        }
+         .grid-2{
+            margin-top: 50px;
+            display: grid;
+            grid-template-columns: 100px 100px 200px;
+        }
+        .grid-3{
+            margin-top: 50px;
+            display: grid;
+            grid-template-columns: 100px 100px 1fr;
+        }
+         .grid-4{
+            margin-top: 50px;
+            display: grid;
+            grid-template-columns: 100px 100px 1fr 1fr;
+        }
+        .demo{
+            background-color: red;
+        }
+        .test{
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="demo">100px</div>
+        <div class="test">
+            <p>100px</p>
+            <p>sdkuvhsdjgvjhwa</p>
+        </div>
+        <div class="demo">100px</div>
+    </div>
+
+
+     <div class="grid-1">
+        <div class="demo">100px</div>
+        <div class="test">
+            <p>100px</p>
+            <p>sdkuvhsdjgvjhwa</p>
+        </div>
+        <div class="demo">200px</div>
+    </div>
+
+
+     <div class="grid-2">
+        <div class="demo">100px</div>
+        <div class="test">
+            <p>100px</p>
+            <p>sdkuvhsdjgvjhwa</p>
+        </div>
+        <div class="demo">200px</div>
+        <div class="test">
+            <p>100px</p>
+            <p>hgdchav</p>
+        </div>
+    </div>
+
+     <div class="grid-3">
+        <div class="demo">1</div>
+        <div class="test">
+            <p>2</p>
+        </div>
+        <div class="demo">3</div>
+    </div>
+
+
+    <div class="grid-4">
+        <div class="demo">1</div>
+        <div class="test">
+            <p>2</p>
+        </div>
+        <div class="demo">3</div>
+         <div class="test">
+            <p>4</p>
+        </div>
+    </div>
+</body>
+</html>
